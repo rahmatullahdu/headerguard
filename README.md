@@ -1,7 +1,7 @@
 # headerguard
 
 [![tests](https://github.com/rahmatullahdu/headerguard/actions/workflows/tests.yml/badge.svg)](https://github.com/rahmatullahdu/headerguard/actions/workflows/tests.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-3776AB)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 Grade a website's **HTTP security headers** from the command line, and get a concrete fix for every
