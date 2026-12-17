@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "headerguard"
+version = "0.1.0"
+description = "Grade a website's HTTP security headers from the command line."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Mohammad Rahmat Ullah" }]
+keywords = ["security", "http-headers", "csp", "hsts", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+headerguard = "headerguard.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/rahmatullahdu/headerguard"
+
+[tool.setuptools]
+packages = ["headerguard"]
